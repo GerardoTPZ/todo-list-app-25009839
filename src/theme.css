@@ -1,0 +1,81 @@
+:root {
+  --azul: #2563eb;
+  --azul-osc: #1d4ed8;
+  --azul-claro: #eaf1fe;
+  --tinta: #1e293b;
+  --mute: #64748b;
+  --verde: #16a34a;
+  --ambar: #d97706;
+}
+
+body { font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+
+.barra { --background: var(--azul); --color: #ffffff; }
+.barra ion-button { --color: #ffffff; }
+.fondo { --background: #f1f5f9; }
+
+/* ---------------- Inicio ---------------- */
+.inicio-cab { padding: 10px 2px 18px; }
+.inicio-cab h1 { font-size: 30px; font-weight: 800; color: var(--tinta); margin: 0; }
+.inicio-cab p { color: var(--mute); margin: 4px 0 0; font-size: 14px; }
+
+.resumen { display: flex; gap: 14px; margin-bottom: 22px; }
+.tarjeta-num {
+  flex: 1; border-radius: 18px; padding: 22px 12px; text-align: center; color: #fff;
+  box-shadow: 0 6px 16px rgba(30, 41, 59, .12);
+}
+.tarjeta-num.pend { background: linear-gradient(135deg, #2563eb, #4f8cff); }
+.tarjeta-num.comp { background: linear-gradient(135deg, #16a34a, #4ade80); }
+.tarjeta-num .num { font-size: 42px; font-weight: 800; line-height: 1; }
+.tarjeta-num .etq { font-size: 14px; margin-top: 6px; opacity: .95; }
+
+.btn-primario {
+  --background: var(--azul); --background-activated: var(--azul-osc);
+  --border-radius: 14px; --padding-top: 20px; --padding-bottom: 20px;
+  font-weight: 700; text-transform: none; font-size: 16px; margin-bottom: 12px;
+}
+.btn-sec {
+  --border-radius: 14px; --border-color: var(--azul); --color: var(--azul);
+  --padding-top: 20px; --padding-bottom: 20px; text-transform: none; font-weight: 600; font-size: 16px;
+}
+
+/* ---------------- Formulario ---------------- */
+.form ion-item { --background: #fff; border-radius: 12px; margin-bottom: 12px; }
+.form .btn-primario { margin-top: 10px; }
+.error { color: #dc2626; font-size: 14px; margin: 2px 4px 10px; }
+
+/* ---------------- Lista ---------------- */
+.lista-wrap { padding: 12px; }
+.seccion { font-size: 14px; color: var(--mute); font-weight: 700; margin: 14px 4px 8px; text-transform: uppercase; letter-spacing: .4px; }
+.vacio { color: var(--mute); padding: 6px 4px; font-size: 14px; }
+
+.fila {
+  display: flex; align-items: center; gap: 10px;
+  background: #fff; border: 1px solid #e2e8f0; border-radius: 14px;
+  padding: 12px 12px; margin-bottom: 10px;
+  box-shadow: 0 2px 6px rgba(30, 41, 59, .04);
+}
+.fila.hecha { opacity: .62; }
+.fila.hecha .fila-titulo { text-decoration: line-through; }
+.check, .borrar { background: none; border: none; cursor: pointer; padding: 2px; display: flex; }
+.check ion-icon { font-size: 26px; color: var(--azul); }
+.fila.hecha .check ion-icon { color: var(--verde); }
+.borrar ion-icon { font-size: 22px; color: #cbd5e1; }
+.fila-centro { flex: 1; min-width: 0; cursor: pointer; }
+.fila-titulo { font-size: 16px; font-weight: 600; color: var(--tinta); }
+.fila-tipo { font-size: 12.5px; color: var(--mute); display: flex; align-items: center; gap: 4px; margin-top: 2px; }
+.fila-tipo ion-icon { font-size: 14px; color: var(--azul); }
+.fila-flecha { font-size: 18px; color: #cbd5e1; cursor: pointer; }
+
+/* ---------------- Detalle ---------------- */
+.detalle { max-width: 560px; margin: 0 auto; }
+.estado { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 700;
+  padding: 6px 12px; border-radius: 999px; margin-bottom: 14px; }
+.estado ion-icon { font-size: 16px; }
+.estado.ok { background: #dcfce7; color: var(--verde); }
+.estado.pend { background: #fef3c7; color: var(--ambar); }
+.det-titulo { font-size: 26px; font-weight: 800; color: var(--tinta); margin: 0 0 16px; }
+.det-campo { display: flex; align-items: center; gap: 8px; font-size: 16px; color: var(--tinta); margin: 10px 0 2px; }
+.det-campo ion-icon { color: var(--azul); font-size: 18px; }
+.det-texto { color: var(--mute); font-size: 15px; line-height: 1.5; margin: 2px 0 20px; padding-left: 26px; }
+.detalle .btn-primario { margin-top: 8px; }

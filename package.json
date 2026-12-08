@@ -1,0 +1,25 @@
+{
+    "name": "todo-list-app",
+    "version": "1.0.0",
+    "private": true,
+    "description": "To-do List App 25009839 - app de lista de tareas (React + Ionic)",
+    "scripts": {
+          "dev": "vite",
+          "build": "tsc && vite build",
+          "preview": "vite preview"
+    },
+    "dependencies": {
+          "@ionic/react": "^8.4.0",
+          "ionicons": "^7.4.0",
+          "react": "^18.3.1",
+          "react-dom": "^18.3.1"
+    },
+    "devDependencies": {
+          "@types/react": "^18.3.12",
+          "@types/react-dom": "^18.3.1",
+          "@vitejs/plugin-react": "^4.3.4",
+          "typescript": "^5.6.3",
+          "vite": "^5.4.11",
+          "vite-plugin-singlefile": "^2.3.4"
+    }
+}
